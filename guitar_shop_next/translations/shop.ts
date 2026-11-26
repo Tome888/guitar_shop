@@ -2,7 +2,7 @@ const shop = {
   mk: {
     titleHero: "Свири како рок ѕвезда",
     underTitle:
-      "Со наследство што датира од 1950-тите, Ibanez комбинира експертска изработка со напредна иновација за да испорача гитари што инспирираат креативност и го унапредуваат твојот настап. Доверени од врвни артисти ширум светот, Ibanez гитарите се создадени за брзо свирење, моќен звук и доминирање на секоја сцена.",
+      "Истражете ја целата понуда на {brand}, од гитари за секојдневно свирење до врвни модели за сцена. Филтрирајте по тип или пребарајте по име и најдете ја гитарата што одговара на вашиот звук.",
     selectSectionTitle: "Погледни ја понудата",
     showing: "ПРИКАЖУВА",
     results: "РЕЗУЛТАТИ ОД",
@@ -13,9 +13,9 @@ const shop = {
   },
 
   en: {
-    titleHero: "Play like a Rock star ",
+    titleHero: "Play like a Rock star",
     underTitle:
-      "With a legacy dating back to the 1950s, Ibanez blends expert craftsmanship with cutting-edge innovation to deliver guitars that inspire creativity and elevate your performance. Trusted by top artists worldwide, Ibanez guitars are built to play fast, sound bold, and stand out on any stage.",
+      "Explore the full {brand} lineup, from everyday players to stage-ready flagships. Filter by type or search by name to find the one that fits your sound.",
     selectSectionTitle: "Check out the Selection",
     showing: "SHOWING",
     results: "RESULTS FROM",
@@ -28,7 +28,7 @@ const shop = {
   al: {
     titleHero: "Luaj si një yll Rock-u",
     underTitle:
-      "Me një trashëgimi që daton nga vitet 1950, Ibanez kombinon mjeshtëri të lartë me inovacion të avancuar për të ofruar kitarra që frymëzojnë kreativitet dhe përmirësojnë performancën tuaj. Të besuara nga artistë të njohur në mbarë botën, kitarret Ibanez janë ndërtuar për të luajtur shpejt, për të tingëlluar fuqishëm dhe për të dalë në pah në çdo skenë.",
+      "Eksploroni gamën e plotë të {brand}, nga kitarat për çdo ditë deri te modelet e nivelit të lartë për skenë. Filtroni sipas llojit ose kërkoni sipas emrit për të gjetur atë që i përshtatet tingullit tuaj.",
     selectSectionTitle: "Shiko Përzgjedhjen",
     showing: "DUKE SHFAQUR",
     results: "REZULTATE NGA",

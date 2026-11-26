@@ -17,7 +17,10 @@ export default function SelectBrand() {
   if (error) return <ErrComponent errMsg={error} />;
 
   return (
-    <section className="w-full flex flex-col justify-center items-center gap-1 pt-14 pb-14 sm:pt-14 sm:pb-14 px-4">
+    <section
+      id="brands"
+      className="w-full flex flex-col justify-center items-center gap-1 pt-14 pb-14 sm:pt-14 sm:pb-14 px-4 scroll-mt-24"
+    >
       <h2 className="text-2xl sm:text-3xl md:text-[44px] font-bold text-zinc-950 text-center">
         {t.brandSecTitle}
       </h2>

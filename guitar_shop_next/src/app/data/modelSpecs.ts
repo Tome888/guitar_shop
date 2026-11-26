@@ -50,7 +50,7 @@ const modelSpecs = [
         bands: ["Double Trouble"],
       },
     ],
-    brandId: "3",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -85,7 +85,7 @@ const modelSpecs = [
         bands: ["King Crimson"],
       },
     ],
-    brandId: "9",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -133,7 +133,7 @@ const modelSpecs = [
         bands: ["Red Hot Chili Peppers"],
       },
     ],
-    brandId: "4",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -168,7 +168,7 @@ const modelSpecs = [
         bands: ["Red Hot Chili Peppers"],
       },
     ],
-    brandId: "5",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -203,7 +203,7 @@ const modelSpecs = [
         bands: ["St. Vincent"],
       },
     ],
-    brandId: "5",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -238,7 +238,7 @@ const modelSpecs = [
         bands: ["Sonic Youth"],
       },
     ],
-    brandId: "3",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -351,7 +351,7 @@ const modelSpecs = [
         bands: ["Iron Maiden"],
       },
     ],
-    brandId: "7",
+    brandId: "1",
   },
   {
     __typename: "Model",
@@ -381,7 +381,7 @@ const modelSpecs = [
         bands: ["George Benson (solo)"],
       },
     ],
-    brandId: "1",
+    brandId: "2",
   },
   {
     __typename: "Model",
@@ -416,7 +416,7 @@ const modelSpecs = [
         bands: ["Racer X", "Mr. Big"],
       },
     ],
-    brandId: "7",
+    brandId: "2",
   },
   {
     __typename: "Model",
@@ -445,7 +445,7 @@ const modelSpecs = [
         bands: ["Tribal Tech"],
       },
     ],
-    brandId: "7",
+    brandId: "2",
   },
   {
     __typename: "Model",
@@ -496,7 +496,7 @@ const modelSpecs = [
         bands: ["AC/DC"],
       },
     ],
-    brandId: "10",
+    brandId: "3",
   },
   {
     __typename: "Model",
@@ -533,7 +533,7 @@ const modelSpecs = [
         bands: ["Led Zeppelin", "The Yardbirds"],
       },
     ],
-    brandId: "2",
+    brandId: "3",
   },
   {
     __typename: "Model",
@@ -563,7 +563,7 @@ const modelSpecs = [
         bands: ["B.B. King (solo)"],
       },
     ],
-    brandId: "7",
+    brandId: "3",
   },
   {
     __typename: "Model",
@@ -593,7 +593,7 @@ const modelSpecs = [
         bands: ["Bob Dylan (solo)"],
       },
     ],
-    brandId: "10",
+    brandId: "3",
   },
   {
     __typename: "Model",
@@ -652,7 +652,7 @@ const modelSpecs = [
         bands: ["Periphery"],
       },
     ],
-    brandId: "6",
+    brandId: "4",
   },
   {
     __typename: "Model",
@@ -681,7 +681,7 @@ const modelSpecs = [
         bands: ["Jane's Addiction", "Red Hot Chili Peppers"],
       },
     ],
-    brandId: "3",
+    brandId: "4",
   },
   {
     __typename: "Model",
@@ -710,7 +710,7 @@ const modelSpecs = [
         bands: ["Grainger Brothers", "John Scofield", "Acoustic Alchemy"],
       },
     ],
-    brandId: "6",
+    brandId: "4",
   },
   {
     __typename: "Model",
@@ -739,7 +739,7 @@ const modelSpecs = [
         bands: ["John Mayer Trio", "Dead & Company"],
       },
     ],
-    brandId: "5",
+    brandId: "4",
   },
   {
     __typename: "Model",
@@ -774,7 +774,7 @@ const modelSpecs = [
         bands: ["Ben Howard (solo)"],
       },
     ],
-    brandId: "3",
+    brandId: "5",
   },
   {
     __typename: "Model",
@@ -803,7 +803,7 @@ const modelSpecs = [
         bands: ["Ed Sheeran (solo)"],
       },
     ],
-    brandId: "7",
+    brandId: "5",
   },
   {
     __typename: "Model",
@@ -847,7 +847,7 @@ const modelSpecs = [
         bands: ["Simon & Garfunkel"],
       },
     ],
-    brandId: "8",
+    brandId: "5",
   },
   {
     __typename: "Model",
@@ -907,7 +907,7 @@ const modelSpecs = [
         bands: ["Miles Davis Band", "Mike Stern Band"],
       },
     ],
-    brandId: "5",
+    brandId: "6",
   },
   {
     __typename: "Model",
@@ -944,7 +944,7 @@ const modelSpecs = [
         bands: ["Mr. Big", "The Winery Dogs"],
       },
     ],
-    brandId: "8",
+    brandId: "6",
   },
   {
     __typename: "Model",
@@ -973,7 +973,7 @@ const modelSpecs = [
         bands: ["Kaori Muraji (solo)"],
       },
     ],
-    brandId: "2",
+    brandId: "6",
   },
   {
     __typename: "Model",
@@ -1003,7 +1003,7 @@ const modelSpecs = [
         bands: ["The Beatles", "Traveling Wilburys"],
       },
     ],
-    brandId: "3",
+    brandId: "7",
   },
   {
     __typename: "Model",
@@ -1038,7 +1038,7 @@ const modelSpecs = [
         bands: ["Stray Cats", "Brian Setzer Orchestra"],
       },
     ],
-    brandId: "6",
+    brandId: "7",
   },
   {
     __typename: "Model",
@@ -1067,7 +1067,7 @@ const modelSpecs = [
         bands: ["Bo Diddley (solo)"],
       },
     ],
-    brandId: "10",
+    brandId: "7",
   },
   {
     __typename: "Model",
@@ -1103,7 +1103,7 @@ const modelSpecs = [
         bands: ["Joe Bonamassa (solo)", "Black Country Communion"],
       },
     ],
-    brandId: "1",
+    brandId: "8",
   },
   {
     __typename: "Model",
@@ -1132,7 +1132,7 @@ const modelSpecs = [
         bands: ["The Beatles"],
       },
     ],
-    brandId: "10",
+    brandId: "8",
   },
   {
     __typename: "Model",
@@ -1163,7 +1163,7 @@ const modelSpecs = [
         bands: ["Oasis", "Noel Gallagher’s High Flying Birds"],
       },
     ],
-    brandId: "6",
+    brandId: "8",
   },
   {
     __typename: "Model",
@@ -1192,7 +1192,7 @@ const modelSpecs = [
         bands: ["Jefferson Airplane", "Hot Tuna"],
       },
     ],
-    brandId: "9",
+    brandId: "8",
   },
   {
     __typename: "Model",
@@ -1250,7 +1250,7 @@ const modelSpecs = [
         bands: ["Ozzy Osbourne", "Quiet Riot"],
       },
     ],
-    brandId: "3",
+    brandId: "9",
   },
   {
     __typename: "Model",
@@ -1279,7 +1279,7 @@ const modelSpecs = [
         bands: ["Megadeth", "Ellefson"],
       },
     ],
-    brandId: "8",
+    brandId: "9",
   },
   {
     __typename: "Model",
@@ -1308,7 +1308,7 @@ const modelSpecs = [
         bands: ["Alter Bridge", "Creed"],
       },
     ],
-    brandId: "3",
+    brandId: "10",
   },
   {
     __typename: "Model",
@@ -1345,7 +1345,7 @@ const modelSpecs = [
         bands: ["King Crimson", "Peter Gabriel Band"],
       },
     ],
-    brandId: "4",
+    brandId: "10",
   },
   {
     __typename: "Model",
@@ -1374,7 +1374,7 @@ const modelSpecs = [
         bands: ["Dream Theater"],
       },
     ],
-    brandId: "2",
+    brandId: "10",
   },
 ];
 

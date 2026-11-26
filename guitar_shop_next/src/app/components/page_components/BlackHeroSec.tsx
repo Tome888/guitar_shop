@@ -21,9 +21,8 @@ export default function BlackHeroSec() {
           <h3 className="text-white tracking-[0.08em] font-bold text-lg uppercase">
             {t.badges[0].title}
           </h3>
-          <p className="text-[#666666] text-[16px]">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum,
-            officia!
+          <p className="text-[#999999] text-[16px] mt-2">
+            {t.badges[0].text}
           </p>
         </li>
 
@@ -35,9 +34,8 @@ export default function BlackHeroSec() {
           <h3 className="text-white tracking-[0.08em] font-bold text-lg uppercase">
             {t.badges[1].title}
           </h3>
-          <p className="text-[#666666] text-[16px]">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum,
-            officia!
+          <p className="text-[#999999] text-[16px] mt-2">
+            {t.badges[1].text}
           </p>
         </li>
 
@@ -49,9 +47,8 @@ export default function BlackHeroSec() {
           <h3 className="text-white tracking-[0.08em] font-bold text-lg uppercase">
             {t.badges[2].title}
           </h3>
-          <p className="text-[#666666] text-[16px]">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum,
-            officia!
+          <p className="text-[#999999] text-[16px] mt-2">
+            {t.badges[2].text}
           </p>
         </li>
       </ul>

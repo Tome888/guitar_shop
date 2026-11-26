@@ -21,7 +21,7 @@ export default function GuitarHero() {
           {t.titleHero}
         </h1>
         <p className="text-base sm:text-lg text-[rgba(102,102,102,1)] w-full max-w-[600px] mx-auto lg:mx-0">
-          {t.underTitle}
+          {t.underTitle.replace("{brand}", selectedBrand?.name ?? "")}
         </p>
       </div>
 

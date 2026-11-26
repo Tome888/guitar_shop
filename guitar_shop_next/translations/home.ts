@@ -11,14 +11,17 @@ const home = {
       {
         imgSrc: "🔶",
         title: "Глатко пребарување",
+        text: "Филтрирајте по бренд, тип и име и најдете ја вистинската гитара за неколку секунди.",
       },
       {
         imgSrc: "🚚",
         title: "ЛЕСНА достава",
+        text: "Секоја гитара е внимателно спакувана и испорачана директно до вашата врата.",
       },
       {
         imgSrc: "💸",
         title: "БРЗИ плаќања",
+        text: "Платете брзо и безбедно со начинот на плаќање што ви одговара.",
       },
     ],
     appTitle:
@@ -53,14 +56,17 @@ const home = {
       {
         imgSrc: "🔶",
         title: "Smooth Browsing",
+        text: "Filter by brand, type and name to find the right guitar in seconds.",
       },
       {
         imgSrc: "🚚",
         title: "EASY Delivery",
+        text: "Every guitar is packed with care and shipped straight to your door.",
       },
       {
         imgSrc: "💸",
         title: "SwiFT PAYMENTS",
+        text: "Pay quickly and securely with the payment method you prefer.",
       },
     ],
     appTitle: "Browse and buy your favorite guitars with VibeStrings.",
@@ -94,14 +100,17 @@ const home = {
       {
         imgSrc: "🔶",
         title: "Shfletim i Qetë",
+        text: "Filtroni sipas markës, llojit dhe emrit për të gjetur kitarën e duhur në pak sekonda.",
       },
       {
         imgSrc: "🚚",
         title: "Dorëzim I Lehtë",
+        text: "Çdo kitarë paketohet me kujdes dhe dërgohet direkt te dera juaj.",
       },
       {
         imgSrc: "💸",
         title: "Pagesa TË Shpejta",
+        text: "Paguani shpejt dhe në mënyrë të sigurt me metodën që preferoni.",
       },
     ],
     appTitle: "Shfletoni dhe blini kitarat tuaja të preferuara me VibeStrings.",

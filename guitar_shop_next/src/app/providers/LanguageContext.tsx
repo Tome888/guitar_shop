@@ -27,6 +27,10 @@ export const LanguageProvider = ({
     }
   }, []);
 
+  useEffect(() => {
+    document.documentElement.lang = language === "al" ? "sq" : language;
+  }, [language]);
+
   const setLanguage = (lang: Language) => {
     localStorage.setItem("lang", lang);
     setLanguageState(lang);
