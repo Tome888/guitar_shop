@@ -78,20 +78,22 @@ export default function NavBar() {
       {/* Right side: Back buttons */}
       <div className="flex items-center gap-4">
         {showBackToList && (
-          <Link href={`/${params.brandId}`}>
-            <button className="text-sm px-4 py-2 hover:bg-gray-300 rounded-md flex items-center gap-2">
-              <ChevronLeft size={18} />
-              <span>Back to List</span>
-            </button>
+          <Link
+            href={`/${params.brandId}`}
+            className="text-sm px-3 sm:px-4 py-2 hover:bg-gray-300 rounded-md flex items-center gap-2"
+          >
+            <ChevronLeft size={18} aria-hidden="true" />
+            <span>Back to List</span>
           </Link>
         )}
 
         {showBackToHome && (
-          <Link href="/">
-            <button className="text-sm px-4 py-2 hover:bg-gray-300 rounded-md flex items-center gap-2">
-              <ChevronLeft size={18} />
-              <span>Back to Home</span>
-            </button>
+          <Link
+            href="/"
+            className="text-sm px-3 sm:px-4 py-2 hover:bg-gray-300 rounded-md flex items-center gap-2"
+          >
+            <ChevronLeft size={18} aria-hidden="true" />
+            <span>Back to Home</span>
           </Link>
         )}
       </div>

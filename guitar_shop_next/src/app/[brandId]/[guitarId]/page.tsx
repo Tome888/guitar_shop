@@ -46,7 +46,7 @@ export default function GuitarPage() {
 
   if (error) return <ErrComponent errMsg={error} />;
 
-  if (!data)
+  if (!data[0])
     return <ItemNotFound msgOne={t.modelNotFound} msgTwo={t.badParams} />;
   const model = data[0];
 

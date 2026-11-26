@@ -26,11 +26,11 @@
 //             />
 //           </Link>
 //           <div className="flex items-center gap-2 mt-4">
-//             <Mail />
+//             <Mail aria-hidden="true" />
 //             <p>Enquiry@VibeStrings.com</p>
 //           </div>
 //           <div className="flex items-center gap-2 mt-2">
-//             <MapPin />
+//             <MapPin aria-hidden="true" />
 //             <p>San Francisco</p>
 //           </div>
 //         </div>
@@ -97,7 +97,7 @@ export default function Footer() {
 
   return (
     <footer className="w-full bg-[#EEEEEE] flex flex-col items-center">
-      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-8 sm:gap-12 w-full p-6 max-w-[1200px]">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 items-start gap-4 lg:gap-12 w-full p-6 max-w-[1200px]">
         <div className="p-4 rounded-md flex flex-col items-start">
           <Link href="/">
             <Image
@@ -111,11 +111,11 @@ export default function Footer() {
             />
           </Link>
           <div className="flex items-center gap-2 mt-4">
-            <Mail />
+            <Mail aria-hidden="true" />
             <p>Enquiry@VibeStrings.com</p>
           </div>
           <div className="flex items-center gap-2 mt-2">
-            <MapPin />
+            <MapPin aria-hidden="true" />
             <p>San Francisco</p>
           </div>
         </div>

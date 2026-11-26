@@ -22,13 +22,13 @@ export default function SearchInput({ setSearch }: SearchInputProps) {
   };
 
   return (
-    <div className="flex gap-2 w-full sm:w-auto justify-between items-center border cursor-pointer p-2 transition-colors duration-200 border-gray-200">
-      <Search />
+    <label className="flex gap-2 w-full sm:w-auto justify-between items-center border cursor-text p-2 transition-colors duration-200 border-gray-200">
+      <Search aria-hidden="true" />
 
       <input
         className="w-[90%]"
         onChange={handleInputChange}
-        type="text"
+        type="search"
         placeholder={
           language === "mk"
             ? "Пребарај по име"
@@ -37,6 +37,6 @@ export default function SearchInput({ setSearch }: SearchInputProps) {
             : "Search by Name"
         }
       />
-    </div>
+    </label>
   );
 }

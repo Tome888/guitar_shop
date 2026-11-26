@@ -36,8 +36,10 @@ export default function FilterInput({
 
   return (
     <div className="relative w-full sm:w-auto">
-      <div
-        className={`flex gap-2 justify-evenly items-center w-[350px] border cursor-pointer p-2 transition-colors duration-200
+      <button
+        type="button"
+        aria-expanded={openFilter}
+        className={`flex gap-2 justify-evenly items-center w-full sm:w-[350px] border cursor-pointer p-2 transition-colors duration-200
           ${isActive ? "border-orange-200 text-[#FF8C60]" : "border-gray-200"}
           hover:border-orange-500 hover:text-[#FF8C60]`}
         onClick={() => setOpenFilter(!openFilter)}
@@ -47,7 +49,7 @@ export default function FilterInput({
           {t.filter}: {field || t.none}
         </p>
         {openFilter ? <ChevronUp /> : <ChevronDown />}
-      </div>
+      </button>
 
       {arrTypes[0] && openFilter && (
         <div className="absolute top-full left-0 z-50 flex flex-col w-full border hover:text-[#FF8C60] bg-white shadow-md mt-1 rounded-lg border-gray-200">

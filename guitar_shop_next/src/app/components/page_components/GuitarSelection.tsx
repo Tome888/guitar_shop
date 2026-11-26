@@ -170,12 +170,12 @@ export default function GuitarSelection() {
 
   return (
     <section className="flex flex-col justify-center items-center pb-20 pt-20">
-      <h2 className="text-xl text-center text-[44px] font-bold text-zinc-950 mb-4">
+      <h2 className="text-center text-3xl md:text-[44px] font-bold text-zinc-950 mb-4">
         {t.selectSectionTitle}
       </h2>
 
       {/* Filters and search */}
-      <div className="flex flex-col sm:flex-row justify-end items-end w-full gap-4 mb-4 px-4 sm:px-0">
+      <div className="flex flex-col sm:flex-row justify-end items-stretch sm:items-end w-full gap-4 mb-4">
         <FilterInput
           field={filterInput}
           setFiled={handleFilterChange}
@@ -191,7 +191,7 @@ export default function GuitarSelection() {
       ) : (
         <div
           ref={scrollContainerRef}
-          className="flex flex-wrap justify-start pl-4 sm:pl-20 items-start p-3 w-full gap-6 overflow-y-auto max-h-[700px] min-h-[500px] mt-4"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-start p-3 w-full gap-6 md:overflow-y-auto md:max-h-[700px] md:min-h-[500px] mt-4"
         >
           {pagedModels.map((model: GuitarModel) => (
             <GuitarCard
@@ -206,7 +206,7 @@ export default function GuitarSelection() {
       )}
 
       {/* Pagination */}
-      <div className="w-full flex flex-col sm:flex-row justify-between items-center gap-4 px-4 sm:px-0 mt-6">
+      <div className="w-full flex flex-col sm:flex-row justify-between items-center gap-4 mt-6">
         <PaginationInfo
           total={filteredModels.length}
           start={start}

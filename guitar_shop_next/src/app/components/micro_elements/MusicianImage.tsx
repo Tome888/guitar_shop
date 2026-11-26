@@ -25,7 +25,7 @@ export default function MusicianImage({
     <img
       src={imgSrc}
       alt={alt}
-      className={`w-[90%] h-[90%] ${customClass}`}
+      className={`w-[90%] h-[85%] object-cover ${customClass}`}
       onError={() => {
         if (imgSrc !== FALLBACK_IMAGE) setImgSrc(FALLBACK_IMAGE);
       }}

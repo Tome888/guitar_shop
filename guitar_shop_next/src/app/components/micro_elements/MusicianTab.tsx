@@ -22,7 +22,7 @@ export default function MusicianTab({ musiciansArr }: MusicianTabProps) {
 
   return (
     <div className="w-full flex flex-col items-center justify-start">
-      <div className="w-full flex items-center justify-center flex-wrap gap-6 py-6">
+      <div className="w-full grid grid-cols-1 md:grid-cols-2 justify-items-center gap-6 py-6 px-4 max-w-[1100px]">
         {visibleMusicians.map((mus, idx) => (
           <MusicianCard
             key={idx}

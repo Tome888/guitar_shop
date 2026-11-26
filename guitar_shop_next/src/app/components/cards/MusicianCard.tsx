@@ -12,9 +12,9 @@ export default function MusicianCard({
   nameMusician,
 }: MusicianCardProps) {
   return (
-    <div className="flex flex-col items-center justify-center w-[500px] h-[500px] gap-2 p-2 bg-[#FFEFE8]">
+    <figure className="flex flex-col items-center justify-center w-full max-w-[500px] aspect-square gap-2 p-2 bg-[#FFEFE8]">
       <MusicianImage src={imgUrl} alt={nameMusician} />
-      <p className="text-[#666666] text-bigger">{nameMusician}</p>
-    </div>
+      <figcaption className="text-[#666666] text-bigger">{nameMusician}</figcaption>
+    </figure>
   );
 }

@@ -1,6 +1,7 @@
 "use client";
 
-import { useParams, useRouter } from "next/navigation";
+import Link from "next/link";
+import { useParams } from "next/navigation";
 import ModelImage from "../micro_elements/ModelImage";
 
 interface GuitarCardProps {
@@ -16,17 +17,16 @@ export default function GuitarCard({
   modelName,
   modelPrice,
 }: GuitarCardProps) {
-  const router = useRouter();
   const { brandId } = useParams();
   return (
-    <div
-      onClick={() => router.push(`/${brandId}/${modelId}`)}
-      className=" w-full sm:w-[calc(50%-1.5rem)] md:w-[calc(33.333%-2rem)] flex flex-col justify-start items-start cursor-pointer transform transition-transform duration-300 hover:scale-105"
+    <Link
+      href={`/${brandId}/${modelId}`}
+      className="w-full flex flex-col justify-start items-start transform transition-transform duration-300 hover:scale-105"
     >
       {/* i made a component if the url fails then use a placeholder image, thats why the image seems slow loading */}
       <ModelImage src={modelImg} alt={modelName} />
-      <h3 className="font-bold text-3xl">{modelName}</h3>
+      <h3 className="font-bold text-2xl md:text-3xl">{modelName}</h3>
       <p>${modelPrice}</p>
-    </div>
+    </Link>
   );
 }

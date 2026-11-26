@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import Image from "next/image";
 import { useBrandContext } from "@/app/providers/BrandContext";
 import { useLanguage } from "@/app/providers/LanguageContext";
@@ -9,7 +9,6 @@ import Loading from "../suspense/Loading";
 import ErrComponent from "../suspense/ErrComponent";
 
 export default function SelectBrand() {
-  const router = useRouter();
   const { brands, loading, error } = useBrandContext();
   const { language } = useLanguage();
   const t = home[language];
@@ -26,13 +25,17 @@ export default function SelectBrand() {
         {t.smallBrandSecTitle}
       </p>
 
-      <div className="flex flex-wrap items-center justify-center w-full gap-4">
+      <ul className="flex flex-wrap items-center justify-center w-full max-w-[1100px] gap-4">
         {brands.map((brand) => (
-          <div
+          <li
             key={brand.id}
-            onClick={() => router.push(`/${brand.id}`)}
-            className="relative w-[40%] sm:w-[30%] md:w-[18%] h-[80px] sm:h-[90px] md:h-[100px] cursor-pointer transform transition-transform duration-300 hover:scale-105"
+            className="relative w-[40%] sm:w-[30%] md:w-[18%] h-[80px] sm:h-[90px] md:h-[100px] transform transition-transform duration-300 hover:scale-105"
           >
+            <Link
+              href={`/${brand.id}`}
+              aria-label={brand.name}
+              className="absolute inset-0 block"
+            >
             <Image
               src={brand.image}
               alt={brand.name}
@@ -41,9 +44,10 @@ export default function SelectBrand() {
               sizes="(max-width: 640px) 40vw, (max-width: 768px) 30vw, 150px"
               priority
             />
-          </div>
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 }

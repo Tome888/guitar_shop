@@ -53,7 +53,7 @@ export default function TabSection({ modelData }: ModelProps) {
           aria-pressed={toggleTab}
           aria-disabled={!modelData.specs}
           onClick={() => setToggleTab(true)}
-          className={`w-[50%] pb-2 pt-8 text-[24px] ${
+          className={`w-[50%] pb-2 pt-8 text-lg md:text-[24px] ${
             toggleTab ? "border-b-7 border-b-amber-500 text-amber-500" : ""
           }`}
         >
@@ -64,7 +64,7 @@ export default function TabSection({ modelData }: ModelProps) {
           aria-pressed={!toggleTab}
           aria-disabled={!modelData.musicians[0]}
           onClick={() => setToggleTab(false)}
-          className={`w-[50%] pb-2 pt-8 text-[24px] ${
+          className={`w-[50%] pb-2 pt-8 text-lg md:text-[24px] ${
             !toggleTab ? "border-b-7 border-b-amber-500 text-amber-500" : ""
           }`}
         >
